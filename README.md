@@ -74,6 +74,8 @@ Every page passes a series of checks, cheapest first. Most pages are settled by 
 
 **The PIN.** Tightening anything is free. Loosening anything (a setting, an allowed site, an unsure picture) needs a PIN, ideally one the person browsing doesn't know.
 
+**Blocked for good.** A short list of well-known porn sites, and any site that labels itself adult, can't be opened at all: not with the PIN, not as an allowed site. Everything else the filter blocks can still be opened with the PIN, so a page blocked by mistake isn't lost.
+
 **Updates, signed and checked on the phone.** Filter lists are updated weekly and the app itself (with its picture and text models) about monthly, all downloaded from this repository. Every update is signed, and the phone checks the signature, the size and the SHA-256 of every file before using it. It refuses anything older than what it has, anything that shrinks the lists a lot, and any app update that isn't signed with the same key. App updates never install by themselves: Android always asks first.
 
 **Keep settings after a reset.** When a PIN is set, the owner can turn this on. The settings and PIN are then encrypted on the phone and a copy kept with the check-in service (see the [privacy note](PRIVACY.md)). The key that unlocks them never leaves the phone, so the service can't read them. If the app's data is cleared or the app reinstalled, it puts everything back, and until it has asked, nothing can be loosened. A factory reset ends it.
